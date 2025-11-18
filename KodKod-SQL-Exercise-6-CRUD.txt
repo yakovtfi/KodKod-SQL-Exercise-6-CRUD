@@ -1,0 +1,62 @@
+1)INSERT INTO students (Id, FullName, IdentityNumber, BirthDate, ClassId, personlId)
+VALUES (1, 'Jennifer Thomas', '999411611691', '2000-07-04', 2, NULL);
+
+
+
+2)INSERT INTO students (Id, FullName, IdentityNumber, BirthDate, ClassId, personlId)
+VALUES (2, 'Michael Clark', '999494918151', '1991-09-18', 4, NULL);
+
+
+
+3)INSERT INTO lecturers (LecturerName, Email)
+VALUES ('John Smith', 'jsmith@university.edu.il');
+
+
+
+4)INSERT INTO study_hours (Id, ClassId, MorningLecturerId, AfternoonLecturerId)
+VALUES (6, 13, 42, 38);
+
+
+
+5)INSERT INTO study_hours (Id, ClassId, MorningLecturerId, AfternoonLecturerId)
+VALUES (7, 38, 17, 25);
+
+
+6)SELECT * FROM classes;
+
+
+
+7)SELECT LecturerName
+FROM lecturers
+WHERE LecturerName LIKE 'M%';
+
+
+
+8)SELECT FullName
+FROM students
+ORDER BY BirthDate DESC, FullName ASC;
+
+
+
+9)UPDATE students
+SET FullName = 'James Smith'
+WHERE IdentityNumber = '999160426740';
+
+
+
+10)UPDATE lecturers
+SET Email = 'noemail@school.com'
+WHERE Email IS NULL;
+
+
+11)UPDATE students
+SET Age = YEAR(CURDATE()) - YEAR(BirthDate);
+
+
+12)DELETE FROM study_hours
+WHERE ClassId > 4;
+
+
+
+13)DELETE FROM students
+WHERE FullName = 'Laura Brown';
